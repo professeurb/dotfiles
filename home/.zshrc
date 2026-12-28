@@ -10,6 +10,8 @@ DISABLE_COMPFIX="true"
 
 zmodload zsh/zprof
 
+eval "$(~/.local/bin/mise activate zsh)"
+
 # https://www.danielmoch.com/posts/2018/11/zsh-compinit-rtfm/
 autoload -Uz compinit
 if [ "$(date +'%j')" != "$(stat -f '%Sm' -t '%j' ~/.zcompdump 2>/dev/null)" ]; then
@@ -83,9 +85,5 @@ case "$PATH" in
 esac
 # <<< Magnitude CLI PATH <<<
 
-# OpenClaw Completion
-[ -f "/Users/olivier/.openclaw/completions/openclaw.zsh" ] && source "/Users/olivier/.openclaw/completions/openclaw.zsh"
-
 # Added by Kiri: its docker and kiri commands (kiri setup --uninstall removes this)
 case ":$PATH:" in *":$HOME/.kiri/bin:"*) ;; *) export PATH="$PATH:$HOME/.kiri/bin" ;; esac
-eval "$(~/.local/bin/mise activate zsh)"
