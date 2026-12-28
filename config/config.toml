@@ -7,6 +7,9 @@ jdix = "latest"
 [settings]
 experimental = true
 
+[settings.self_update]
+auto = true
+
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
 "~/.config/ocamlformat" = { mode = "track" }
