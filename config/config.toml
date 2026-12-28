@@ -3,7 +3,6 @@ builtin = "history-watch"
 
 [tools]
 jdix = "latest"
-zoxide = "latest"
 
 [settings]
 experimental = true
