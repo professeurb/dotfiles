@@ -4,6 +4,9 @@ builtin = "history-watch"
 [bootstrap.mise_shell_activate]
 zsh = true
 
+[tasks.bootstrap]
+run = "echo Hello world."
+
 [tools]
 jdix = "latest"
 
@@ -15,6 +18,4 @@ auto = true
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
-"~/.config/ocamlformat" = { mode = "track" }
-"~/.ocamlinit" = { mode = "track" }
 "~/.zshrc" = { mode = "track" }
