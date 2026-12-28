@@ -1,0 +1,12 @@
+[bootstrap.services.mise-history]
+builtin = "history-watch"
+
+[tools]
+jdix = "latest"
+
+[settings]
+experimental = true
+
+[dotfiles]
+"~/.config/mise" = { mode = "track" }
+"~/.zshrc" = { mode = "track" }
