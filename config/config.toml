@@ -9,4 +9,5 @@ experimental = true
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
+"~/.config/ocamlformat" = { mode = "track" }
 "~/.zshrc" = { mode = "track" }

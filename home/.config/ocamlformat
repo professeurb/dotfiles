@@ -1,0 +1,5 @@
+exp-grouping = preserve
+if-then-else = k-r
+let-and = sparse
+margin = 60
+wrap-comments = false

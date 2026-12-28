@@ -8,6 +8,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/ocamlformat",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.zshrc",
       "autosave": true,
       "encrypt": false,
@@ -16,5 +22,7 @@
   ],
   "exclude": [],
   "recipients": [],
-  "permissions": {}
+  "permissions": {
+    "home/.config": 448
+  }
 }
