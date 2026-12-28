@@ -1,2 +1,9 @@
 [tools]
 opam = "latest"
+
+[tasks.bootstrap]
+run = "opam init ; opam install --yes dot-merlin-reader down merlin ocaml-lsp-server ocamlformat ocp-index"
+
+[dotfiles]
+"~/.config/ocamlformat" = { mode = "track" }
+"~/.ocamlinit" = { mode = "track" }
