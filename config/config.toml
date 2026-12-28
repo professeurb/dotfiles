@@ -1,6 +1,9 @@
 [bootstrap.services.mise-history]
 builtin = "history-watch"
 
+[bootstrap.mise_shell_activate]
+zsh = true
+
 [tools]
 jdix = "latest"
 
