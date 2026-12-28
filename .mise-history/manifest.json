@@ -14,6 +14,12 @@
       "variants": []
     },
     {
+      "path": "home/.ocamlinit",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.zshrc",
       "autosave": true,
       "encrypt": false,
